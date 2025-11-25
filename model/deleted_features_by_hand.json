@@ -1,0 +1,10 @@
+[
+    "year",
+    "quarter",
+    "month",
+    "sin_month",
+    "cos_month",
+    "day_of_year",
+    "sin_dayofyear",
+    "cos_dayofyear"
+]

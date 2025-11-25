@@ -1,0 +1,7 @@
+[
+  "day",
+  "hour",
+  "weekday",
+  "is_holiday",
+  "time_of_day"
+]

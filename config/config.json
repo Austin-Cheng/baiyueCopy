@@ -1,0 +1,6 @@
+{
+  "uri": "thrift://172.16.5.165:9083",
+  "warehouse": "hdfs:///paimon/bigdata_proj",
+  "min_train_data_length": 2160,
+  "min_test_data_length": 72
+}
